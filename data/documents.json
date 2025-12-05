@@ -1,0 +1,32 @@
+[
+  {
+    "id": "d1",
+    "title": "Declaration of Independence (1971)",
+    "type": "declaration",
+    "date": "1971-03-26",
+    "relevance": 9,
+    "summary": "Official declaration of independence.",
+    "file": "assets/pdfs/declaration1971.pdf",
+    "source": "National Archive"
+  },
+  {
+    "id": "d2",
+    "title": "Treaty Draft",
+    "type": "treaty",
+    "date": "1971-01-15",
+    "relevance": 7,
+    "summary": "Draft version of treaty documents.",
+    "file": "assets/pdfs/treaty-draft.pdf",
+    "source": "University Library"
+  },
+  {
+    "id": "d3",
+    "title": "Instrumental Correspondence",
+    "type": "correspondence",
+    "date": "1970-12-12",
+    "relevance": 6,
+    "summary": "Letters exchanged between leaders.",
+    "file": "assets/pdfs/correspondence1.pdf",
+    "source": "Private Collection"
+  }
+]

@@ -1,0 +1,86 @@
+[
+  {
+    "id": "g1",
+    "thumb": "assets/images/photo1-thumb.jpg",
+    "large": "assets/images/photo1-large.jpg",
+    "caption": "Photo 1 caption",
+    "category": "events"
+  },
+  {
+    "id": "g2",
+    "thumb": "assets/images/photo2-thumb.jpg",
+    "large": "assets/images/photo2-large.jpg",
+    "caption": "Photo 2 caption",
+    "category": "locations"
+  },
+  {
+    "id": "g3",
+    "thumb": "assets/images/photo3-thumb.jpg",
+    "large": "assets/images/photo3-large.jpg",
+    "caption": "Photo 3 caption",
+    "category": "people"
+  },
+  {
+    "id": "g4",
+    "thumb": "assets/images/photo4-thumb.jpg",
+    "large": "assets/images/photo4-large.jpg",
+    "caption": "Photo 4 caption",
+    "category": "archives"
+  },
+  {
+    "id": "g5",
+    "thumb": "assets/images/photo5-thumb.jpg",
+    "large": "assets/images/photo5-large.jpg",
+    "caption": "Photo 5 caption",
+    "category": "events"
+  },
+  {
+    "id": "g6",
+    "thumb": "assets/images/photo6-thumb.jpg",
+    "large": "assets/images/photo6-large.jpg",
+    "caption": "Photo 6 caption",
+    "category": "locations"
+  },
+  {
+    "id": "g7",
+    "thumb": "assets/images/photo7-thumb.jpg",
+    "large": "assets/images/photo7-large.jpg",
+    "caption": "Photo 7 caption",
+    "category": "people"
+  },
+  {
+    "id": "g8",
+    "thumb": "assets/images/photo8-thumb.jpg",
+    "large": "assets/images/photo8-large.jpg",
+    "caption": "Photo 8 caption",
+    "category": "archives"
+  },
+  {
+    "id": "g9",
+    "thumb": "assets/images/photo9-thumb.jpg",
+    "large": "assets/images/photo9-large.jpg",
+    "caption": "Photo 9 caption",
+    "category": "events"
+  },
+  {
+    "id": "g10",
+    "thumb": "assets/images/photo10-thumb.jpg",
+    "large": "assets/images/photo10-large.jpg",
+    "caption": "Photo 10 caption",
+    "category": "locations"
+  },
+  {
+    "id": "g11",
+    "thumb": "assets/images/photo11-thumb.jpg",
+    "large": "assets/images/photo11-large.jpg",
+    "caption": "Photo 11 caption",
+    "category": "people"
+  },
+  {
+    "id": "g12",
+    "thumb": "assets/images/photo12-thumb.jpg",
+    "large": "assets/images/photo12-large.jpg",
+    "caption": "Photo 12 caption",
+    "category": "archives"
+  }
+]

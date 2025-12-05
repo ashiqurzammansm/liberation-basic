@@ -1,0 +1,18 @@
+[
+  {
+    "id": "i1",
+    "name": "Shaheed Veteran A",
+    "bio": "Freedom fighter who participated in frontline operations.",
+    "summary": "Describes tactical operations and local support.",
+    "audio": "assets/audio/interview1.mp3",
+    "transcript": "(transcript excerpt)"
+  },
+  {
+    "id": "i2",
+    "name": "Witness B",
+    "bio": "Civilian witness from a refugee camp.",
+    "summary": "Describes civilian experiences and displacement.",
+    "audio": "assets/audio/interview2.mp3",
+    "transcript": "(transcript excerpt)"
+  }
+]
